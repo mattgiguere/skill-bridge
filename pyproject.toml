@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-bridge"
+version = "0.1.0a0"
+description = "Sync Agent Skills across Claude Code, Codex, Cursor, Warp, and other compatible tools."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Matt Giguere" }]
+keywords = ["skills", "agent-skills", "claude", "codex", "cursor", "warp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+skill-bridge = "skill_bridge.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
